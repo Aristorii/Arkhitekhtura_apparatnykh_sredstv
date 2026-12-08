@@ -7,7 +7,6 @@
 | Файл | Описание | Ссылка |
 | :--- | :--- | :---: |
 | `cr_01.md` | Отчёт по самостоятельной работе | [`Открыть`](https://github.com/Aristorii/Arkhitektura_apparatnykh_sredstv/blob/main/cr_01/cr_01.md) |
-| `info.txt` | Дополнительная информация / исходные данные | [`Открыть`](https://github.com/Aristorii/Arkhitektura_apparatnykh_sredstv/blob/main/cr_01/info.txt) |
 
 ---
 [Вернуться в корень репозитория](../README.md)
